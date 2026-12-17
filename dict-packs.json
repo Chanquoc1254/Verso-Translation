@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "id": "co-dai",
+      "name": "Gói Cổ đại",
+      "version": 1,
+      "entries": [
+        {"zh": "娘娘", "tag": "co_dai", "vi": "nương nương (hoàng hậu, phi tần) | nương nương (nữ thần được thờ)"}
+      ]
+    }
+  ]
+}
